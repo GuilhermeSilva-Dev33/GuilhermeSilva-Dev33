@@ -1,4 +1,3 @@
-@'
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Guilherme Silva - Java Back End Developer">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -21,7 +20,7 @@
   <rect x="56" y="48" width="290" height="30" rx="15" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
   <circle cx="76" cy="63" r="5" fill="#22C55E"/>
   <text x="92" y="68" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="13">
-    runtime: 5Âº sem. Fatec â€¢ open_to_work
+    runtime: 5º sem. Fatec • open_to_work
   </text>
 
   <!-- Main identity -->
@@ -71,4 +70,3 @@
     </text>
   </g>
 </svg>
-'@ | Out-File -FilePath assets/hero-dark.svg -Encoding utf8

@@ -33,24 +33,24 @@ Busco uma oportunidade de **estágio ou vaga júnior em Java Back End** para con
 
 ## Tecnologias
 
-<img src="https://img.shields.io/badge/Java-0F172A?style=for-the-badge&logo=openjdk&logoColor=FBBF24" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-0F172A?style=for-the-badge&logo=springboot&logoColor=4ADE80" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/APIs_REST-0F172A?style=for-the-badge&logo=fastapi&logoColor=38BDF8" alt="APIs REST" />
-<img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="SQL" />
-<img src="https://img.shields.io/badge/NoSQL-0F172A?style=for-the-badge&logo=mongodb&logoColor=4ADE80" alt="NoSQL" />
-<img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=FBBF24" alt="Git" />
-<img src="https://img.shields.io/badge/Linux-0F172A?style=for-the-badge&logo=linux&logoColor=F1F5F9" alt="Linux" />
+<img src="./assets/badges/java.svg" alt="Java" />
+<img src="./assets/badges/spring-boot.svg" alt="Spring Boot" />
+<img src="./assets/badges/apis-rest.svg" alt="APIs REST" />
+<img src="./assets/badges/sql.svg" alt="SQL" />
+<img src="./assets/badges/nosql.svg" alt="NoSQL" />
+<img src="./assets/badges/docker.svg" alt="Docker" />
+<img src="./assets/badges/git.svg" alt="Git" />
+<img src="./assets/badges/linux.svg" alt="Linux" />
 
 <br><br>
 
 ## Contato
 
 <a href="https://www.linkedin.com/in/guilherme-silva94">
-  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  <img src="./assets/badges/linkedin.svg" alt="LinkedIn" />
 </a>
 <a href="mailto:guimesilva.dev33@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-0F172A?style=for-the-badge&logo=gmail&logoColor=FBBF24" alt="E-mail" />
+  <img src="./assets/badges/email.svg" alt="E-mail" />
 </a>
 
 </div>
